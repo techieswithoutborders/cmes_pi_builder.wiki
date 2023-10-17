@@ -14,7 +14,7 @@ This is useful for hosts that you don't have physical access to.
     Type `sudo crontabe -e` to open root's crontab. Enter the following:
 
     ```bash
-   # Revert changes
+    # Revert changes
     0,30 * * * * /usr/bin/cp /etc/systemd/network/04-eth0.network.old /etc/systemd/network/04-eth0.network; sudo reboot
     ```
  4. Make your changes and restart networking or reboot.
